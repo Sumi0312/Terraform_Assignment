@@ -10,9 +10,6 @@ state/
 plans/
 *.tfplan
 
-# Local variables/secrets; keep only *.tfvars.example in source control
-*.tfvars
-!*.tfvars.example
 
 # Crash logs
 crash.log
