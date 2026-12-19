@@ -1,0 +1,24 @@
+# Terraform working directory and provider cache
+**/.terraform/*
+
+# Terraform state and state backups (may contain secrets)
+state/
+*.tfstate
+*.tfstate.*
+
+# Saved plans may contain sensitive values
+plans/
+*.tfplan
+
+# Local variables/secrets; keep only *.tfvars.example in source control
+*.tfvars
+!*.tfvars.example
+
+# Crash logs
+crash.log
+crash.*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

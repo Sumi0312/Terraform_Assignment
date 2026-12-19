@@ -1,0 +1,10 @@
+variable "name" { type = string }
+variable "ami_id" { type = string }
+variable "instance_type" { type = string }
+variable "root_volume_size_gb" { type = number }
+variable "root_volume_type" { type = string }
+variable "subnet_id" { type = string }
+variable "security_group_id" { type = string }
+variable "monitoring" { type = bool }
+variable "associate_public_ip_address" { type = bool }
+variable "tags" { type = map(string) }
